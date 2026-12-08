@@ -40,5 +40,5 @@ Hospital Management System is a software project used to manage hospital activit
 
 The purpose of this project is to manage hospital information easily and efficiently.
 
-Hospital Contact: 1234567890
+Hospital Contact: 9876543210
 
